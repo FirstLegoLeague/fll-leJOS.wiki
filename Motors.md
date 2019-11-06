@@ -16,7 +16,9 @@ Example:
 new LargeMotor("armMotor", 'A');
 ```
 
+If your motor is inverted, you can declare so by adding `true` to the constructor:
 
+`new LargeMotor("armMotor", 'A', true);`
 
 ## Accessing motors
 
@@ -31,10 +33,6 @@ This will allow you to use the motor as follows:
 ```java
 RobotMap.getMotor("armMotor").forward(1.0);
 ```
-
-If your motor is inverted, you can declare so by adding `true` to the constructor:
-
-`new LargeMotor("armMotor", 'A', true);`
 
 ## General information
 
