@@ -1,11 +1,9 @@
 * [Overview](https://github.com/FirstLegoLeague/fll-leJOS/wiki/Overview)
 * Code Documentation
-    * Hardware
-        * [Motors]
-        * [Sensors]
-        * [Chassis]
-    * Flow control
-        * [Wait]
+    * [Motors]
+    * [Sensors]
+    * [Chassis]
+    * [Wait]
 * Writing our first run
     * [Defining hardware]
     * [Writing a basic motor control run]
