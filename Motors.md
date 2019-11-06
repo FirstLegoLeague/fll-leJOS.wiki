@@ -5,7 +5,7 @@ You can then access and operate on that motor.
 
 ## Defining motors
 
-To define a new motor, write the following in Hardwa
+To define a new motor, write the following in HardwareCreator
 
 ```java
 new LargeMotor(String name, char port);
@@ -22,7 +22,7 @@ To access a motor, call `RobotMap.getMotor()` with either the name or port:
 
 ```java
 RobotMap.getMotor("armMotor")
-RobotMap.getMotor('A)
+RobotMap.getMotor('A')
 ```
 
 This will allow you to use the motor as follows:
