@@ -3,7 +3,7 @@
     * [Motors](https://github.com/FirstLegoLeague/fll-leJOS/wiki/Motors)
     * [Sensors](https://github.com/FirstLegoLeague/fll-leJOS/wiki/Sensors)
     * [Chassis]
-    * [Wait]
+    * [Wait](https://github.com/FirstLegoLeague/fll-leJOS/wiki/Wait)
 * Writing our first run
     * [Defining hardware]
     * [Writing a basic motor control run]
