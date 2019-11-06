@@ -16,6 +16,8 @@ Example:
 new LargeMotor("armMotor", 'A');
 ```
 
+
+
 ## Accessing motors
 
 To access a motor, call `RobotMap.getMotor()` with either the name or port:
@@ -29,6 +31,10 @@ This will allow you to use the motor as follows:
 ```java
 RobotMap.getMotor("armMotor").forward(1.0);
 ```
+
+If your motor is inverted, you can declare so by adding `true` to the constructor:
+
+`new LargeMotor("armMotor", 'A', true);`
 
 ## General information
 
