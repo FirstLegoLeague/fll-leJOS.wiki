@@ -32,7 +32,7 @@ RobotMap.getMotor("armMotor").forward(1.0);
 
 ## General information
 
-Motors have forward and backwards commands, as well as drive for degrees or seconds. (Similar to the Mindstorms software).
+Motors have `forward(double speed)` and `backwards(double speed)` commands, as well as drive for degrees or seconds. (Similar to the Mindstorms software).
 A motor's speed is always between 0 and 1 when a direction is specified (i.e. motor.forward() ) or between -1 and 1 when no direction is specified (i.e. motor.rotate(speed, degrees, brake) )
 
 The brake boolean at the end of certain functions specify whether the motor should brake or coast. (Again, similar to Mindstorms)
