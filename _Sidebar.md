@@ -1,7 +1,7 @@
 * [Overview](https://github.com/FirstLegoLeague/fll-leJOS/wiki/Overview)
 * Code Documentation
     * [Motors](https://github.com/FirstLegoLeague/fll-leJOS/wiki/Motors)
-    * [Sensors]
+    * [Sensors](https://github.com/FirstLegoLeague/fll-leJOS/wiki/Sensors)
     * [Chassis]
     * [Wait]
 * Writing our first run
