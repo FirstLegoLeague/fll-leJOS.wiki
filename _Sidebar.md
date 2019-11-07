@@ -5,7 +5,7 @@
     * [Chassis](https://github.com/FirstLegoLeague/fll-leJOS/wiki/Chassis)
     * [Wait](https://github.com/FirstLegoLeague/fll-leJOS/wiki/Wait)
 * Writing our first run
-    * [Defining hardware]
+    * [Defining hardware](https://github.com/FirstLegoLeague/fll-leJOS/wiki/Defining-Hardware)
     * [Writing a basic motor control run]
     * [Adding sensors and waits]
     * [Finishing up]
