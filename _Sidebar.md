@@ -8,7 +8,7 @@
     * [Defining hardware](https://github.com/FirstLegoLeague/fll-leJOS/wiki/Defining-Hardware)
     * [Writing a basic motor control run]
     * [Adding sensors and waits]
-    * [Finishing up]
+    * [Defining Runs]
 * Writing our second run
     * [Using the chassis]
     * [Finishing up]
