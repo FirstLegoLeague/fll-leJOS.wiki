@@ -18,7 +18,7 @@ To define a RobotChassis, use: `new RobotChassis(String leftMotorName, char left
 
 (There are a few constructors, in case some parameters are not specified)
 
-# Example HardWareCreator File
+# Example HardwareCreator File
 
 ```java
 public class HardwareCreator {
