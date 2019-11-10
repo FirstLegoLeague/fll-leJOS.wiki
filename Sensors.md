@@ -1,5 +1,3 @@
-# Sensors
-
 # Overview
 
 FLL-leJOS has 4 sensor types:
