@@ -1,4 +1,4 @@
-# Syntax
+## Syntax
 
 Hardware is defined inside the `init()` method of the HardwareCreator class.
 
@@ -18,7 +18,7 @@ To define a RobotChassis, use: `new RobotChassis(String leftMotorName, char left
 
 (There are a few constructors, in case some parameters are not specified)
 
-# Example HardwareCreator File
+## Example HardwareCreator File
 
 ```java
 public class HardwareCreator {
