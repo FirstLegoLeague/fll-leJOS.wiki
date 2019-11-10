@@ -19,3 +19,5 @@ Your project should look like this:
         HardwareCreator.java
         RunCreator.java
 ```
+
+In all further wiki examples and tutorials, this package layout will be used.
