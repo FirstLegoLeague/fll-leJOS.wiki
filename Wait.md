@@ -1,5 +1,3 @@
-# The Wait class
-
 The Wait class provides you with two useful methods for flow control:
 
 1. Wait.waitForSeconds(double seconds)
