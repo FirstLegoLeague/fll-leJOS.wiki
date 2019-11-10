@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 FLL-leJOS has 4 sensor types:
 - Gyro
@@ -6,7 +6,7 @@ FLL-leJOS has 4 sensor types:
 - Color
 - Ultrasonic
 
-# Defining Sensors
+## Defining Sensors
 
 To define a new sensor, write the following in HardwareCreator:
 
@@ -19,7 +19,7 @@ new GyroSensor("myGyro", 1);
 new TouchSensor("myTouchSensor", 3);
 ```
 
-# Accessing Sensors
+## Accessing Sensors
 
 To access a sensor, call RobotMap.getSensor() with either the name or port:
 
@@ -34,7 +34,7 @@ This will allow you to use the sensor as follows:
 RobotMap.getSensor(3).read();
 ```
 
-# General Information
+## General Information
 Sensors have one primary function: read()
 read() returns a double containing the current sensor value.
 
