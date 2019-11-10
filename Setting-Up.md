@@ -1,5 +1,3 @@
-# Setting Up
-
 After you've cloned the project and converted it into a leJOS EV3 project [as described in the README](https://github.com/FirstLegoLeague/fll-leJOS/blob/master/README.md), it's time to set up your project.
 
 This is the *recommended* project setup. Feel free to organize your files inside FLL-leJOS however you like, but if you don't know where to start, this might be useful.
