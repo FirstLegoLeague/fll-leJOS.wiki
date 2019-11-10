@@ -27,6 +27,7 @@ public class HardwareCreator {
 		new MediumMotor("armMotor", 'A');
 		
 		new GyroSensor("gyro", 1);
+                new TouchSensor("touch", 2);
 	}
 }
 ```
