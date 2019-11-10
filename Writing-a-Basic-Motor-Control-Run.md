@@ -1,5 +1,3 @@
-# Writing a Basic Motor Control Run
-
 In this first example, we will create a program that spins a meduim motor 420 degrees forward, waits a few seconds, and then spins it back.
 We will be using the `armMotor` on port `A`, that we defined in the [Defining Hardware](https://github.com/FirstLegoLeague/fll-leJOS/wiki/Defining-Hardware) tutorial.
 
