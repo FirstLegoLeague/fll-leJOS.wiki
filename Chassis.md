@@ -1,5 +1,3 @@
-# Chassis
-
 The RobotChassis class is an implementation of a basic robot chassis.
 
 The RobotChassis can be used for any chassis:
